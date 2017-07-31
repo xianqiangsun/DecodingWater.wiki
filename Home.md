@@ -1,10 +1,12 @@
-``````````````````# Welcome to the DecodingWater wiki!``````````````````
+# Welcome to the DecodingWater wiki!
 
 This is a very prelimary version of app for calculating the enthalpy and entropy of water molecules in protein.
 
 Dr. Xianqiang Sun
 xiansu@kth.se
+
 xianqiangsun@wustl.edu
+
 xianqiangleo@gmail.com
 
 Supervised by Prof. Yaoquan Tu

@@ -13,7 +13,7 @@ Supervised by Prof. Yaoquan Tu
 
 yaoquan@kth.se
 
-Sun, X., H. Agren, and Y. Tu. 2014. 'Functional water molecules in rhodopsin activation', The Journal of Physical Chemistry B, 118: 10863-73. ([Sun, X., H. Agren, and Y. Tu. 2014. 'Functional water molecules in rhodopsin activation', The Journal of Physical Chemistry B, 118: 10863-73.](http://pubs.acs.org/doi/abs/10.1021/jp505180t))
+Sun, X., H. Agren, and Y. Tu. 2014. 'Functional water molecules in rhodopsin activation', The Journal of Physical Chemistry B, 118: 10863-73. ([website](http://pubs.acs.org/doi/abs/10.1021/jp505180t))
 
 
 I am currently updating new version of this software and it will be release in the end of 2017.

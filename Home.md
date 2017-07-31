@@ -1,5 +1,22 @@
-Welcome to the DecodingWater wiki!
-Information about the entropy calculation for water molecules:
+``````````````````# Welcome to the DecodingWater wiki!``````````````````
+
+This is a very prelimary version of app for calculating the enthalpy and entropy of water molecules in protein.
+
+Dr. Xianqiang Sun
+xiansu@kth.se
+xianqiangsun@wustl.edu
+xianqiangleo@gmail.com
+
+Supervised by Prof. Yaoquan Tu
+
+yaoquan@kth.se
+
+
+I am currently updating new version of this software and it will be release in the end of 2017.
+
+
+
+## Information about the entropy calculation for water molecules:
 1. Center information and coordinates parsing:
 ¥	a. Read the trajectory file ('.dcd' as file extension), with python script 'readDCDFile.py',you will get the file name 'distance.txt', which includes all the oxygen atom information and coordinates.
 ¥	b. Cluster all the water oxygen coordinated in the 'distance.txt' file to obtain the centers.
